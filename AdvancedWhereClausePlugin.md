@@ -34,11 +34,12 @@ YourDomainExample{
 Code example:
 <pre>
 YourDomainExample e=new YourDomainExample();
-e.createCriteria().orColumnAlogic().orColumnBlogic();
+e.createCriteria().orColumnAlogic().orColumnBlogic(); // a or b
 ... ...
 Criteria c1=e.createCriteria();
-c1.andColumnClogic();
-e.and(c1);
+c1.andColumnClogic(); //c
+... ... 
+e.and(c1); //(a or b) and c
 ... ...
 mapper.selectByExample(e);
 ... ...
