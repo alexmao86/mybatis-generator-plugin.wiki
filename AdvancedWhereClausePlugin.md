@@ -7,10 +7,10 @@ in some case, this is really inconvenient, for example, you want you sql as foll
 <pre>
 select columns from table where <b>(a and c) or (b and c)</b>,</pre> 
 Above example is simple, if clause is complex, it is hard to transform it, there are many duplicated codes to 
-write down its equivalent,
-<pre>
-&lt;plugin type="net.sourceforge.jweb.mybatis.generator.plugins.AdvancedWhereClausePlugin"/&gt; DO it
-</pre>
+write down its equivalent.　AdvancedWhereClausePlugin　can process this very well.
+
+&lt;plugin type="net.sourceforge.jweb.mybatis.generator.plugins.AdvancedWhereClausePlugin"/&gt; 
+
 You will see
 <pre>
 YourDomainExample{
