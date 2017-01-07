@@ -8,10 +8,11 @@ in some case, this is really inconvenient, for example, you want you sql as foll
 select columns from table where <b>(a and c) or (b and c)</b>,</pre> 
 Above example is simple, if clause is complex, it is hard to transform it, there are many duplicated codes to 
 write down its equivalent.　AdvancedWhereClausePlugin　can process this very well.
-
+<br>
+<b>
 &lt;plugin type="net.sourceforge.jweb.mybatis.generator.plugins.AdvancedWhereClausePlugin"/&gt; 
-
-You will see
+</b>
+<br>In you Client java file, You will see
 <pre>
 YourDomainExample{
 ...
@@ -28,4 +29,17 @@ YourDomainExample{
    ...
  }
 }
+</pre>
+<br>
+Code example:
+<pre>
+YourDomainExample e=new YourDomainExample();
+e.createCriteria().orColumnAlogic().orColumnBlogic();
+... ...
+Criteria c1=e.createCriteria();
+c1.andColumnClogic();
+e.and(c1);
+... ...
+mapper.selectByExample(e);
+... ...
 </pre>
