@@ -1,6 +1,6 @@
 # WIKI Pages
 * Mybatis generator plugins<br>
---AdvancedWhereClausePlugin<br>
+--[AdvancedWhereClausePlugin](AdvancedWhereClausePlugin)<br>
 --CacheAnnotationPlugin<br>
 --CriteriaBuilderPlugin<br>
 --MapperDecoratorPlugin<br>
